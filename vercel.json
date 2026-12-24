@@ -7,6 +7,8 @@
     { "source": "/contact-us/", "destination": "/Contact Us.html" },
     { "source": "/join-us", "destination": "/Join Us.html" },
     { "source": "/join-us/", "destination": "/Join Us.html" },
+    { "source": "/volunteer-registration", "destination": "/Join Us.html" },
+    { "source": "/volunteer-registration/", "destination": "/Join Us.html" },
     { "source": "/account-login", "destination": "/login.html" },
     { "source": "/account-login/", "destination": "/login.html" },
     { "source": "/login", "destination": "/login.html" },
