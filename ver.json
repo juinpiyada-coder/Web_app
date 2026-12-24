@@ -1,0 +1,7 @@
+{
+  "app_name": "KC Ahitan - Sarkaghat Vikas",
+  "version": "1.0.0",
+  "api_base_url": "https://sktvikas.com/api.app",
+  "apk_url": "https://sktvikas.com/api.app/downloads/app-release.apk",
+  "force_update": false
+}
