@@ -1,0 +1,324 @@
+# Translation of Themes - Hello Elementor in Hindi
+# This file is distributed under the same license as the Themes - Hello Elementor package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-04-30 06:03:25+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: hi_IN\n"
+"Project-Id-Version: Themes - Hello Elementor\n"
+
+#. Theme Name of the theme
+#: style.css
+#, gp-priority: high
+msgid "Hello Elementor"
+msgstr "हैलो एलेमेंटर"
+
+#: includes/settings/settings-footer.php:750
+#: includes/settings/settings-header.php:784
+msgid "Elementor Pro"
+msgstr "एलिमेंटर प्रो"
+
+#: includes/settings/settings-footer.php:740
+#: includes/settings/settings-header.php:774
+msgid "Get Elementor Pro"
+msgstr "एलीमेंटर प्रो प्राप्त करें"
+
+#: includes/customizer/customizer-action-links.php:47
+#: includes/customizer/customizer-action-links.php:66
+#: includes/customizer/customizer-action-links.php:76
+#: includes/customizer/customizer-action-links.php:86
+msgid "Elementor"
+msgstr "एलेमेंटर"
+
+#: includes/customizer-functions.php:17 includes/elementor-functions.php:216
+msgid "Header & Footer"
+msgstr "हैडर और फुटर"
+
+#. translators: %s: Link that opens Elementor's "Site Identity" panel.
+#: includes/settings/settings-footer.php:323
+#: includes/settings/settings-header.php:325
+msgid "Go to <a href=\"%s\">Site Identity</a> to manage your site's title"
+msgstr "अपनी साइट का शीर्षक प्रबंधित करने के लिए <a href=\"%s\">साइट पहचान</a> पर जाएं"
+
+#: header.php:30
+msgid "Skip to content"
+msgstr "सामग्री पर जाएं"
+
+#: includes/settings/settings-header.php:664
+msgid "None"
+msgstr "कुछ भी नहीं"
+
+#: includes/settings/settings-header.php:640
+msgid "Horizontal"
+msgstr "क्षैतिज"
+
+#: includes/settings/settings-footer.php:620
+#: includes/settings/settings-header.php:683
+msgid "Color"
+msgstr "रंग"
+
+#: includes/settings/settings-header.php:788
+msgid "Create Header"
+msgstr "हैडर बनाएं"
+
+#: includes/settings/settings-header.php:698
+msgid "Toggle Color"
+msgstr "टॉगल रंग"
+
+#: includes/settings/settings-header.php:669
+msgid "Breakpoint"
+msgstr "ब्रेकप्वाइंट"
+
+#: includes/settings/settings-header.php:641
+msgid "Dropdown"
+msgstr "ड्रॉपडाउन"
+
+#: includes/settings/settings-header.php:636
+msgid "Menu Layout"
+msgstr "मेनू लेआउट"
+
+#: includes/settings/settings-footer.php:754
+msgid "Create Footer"
+msgstr "फुटर बनाएँ"
+
+#: includes/settings/settings-footer.php:672
+msgid "All rights reserved"
+msgstr "सर्वाधिकार सुरक्षित"
+
+#. translators: %s: Link that opens the menus screen.
+#: includes/settings/settings-footer.php:586
+#: includes/settings/settings-header.php:602
+msgid "Go to <a href=\"%s\" target=\"_blank\">Menus screen</a> to create one."
+msgstr "एक बनाने के लिए <a href=\"%s\" target=\"_blank\">मेनू स्क्रीन</a> पर जाएं।"
+
+#: includes/settings/settings-footer.php:583
+#: includes/settings/settings-header.php:599
+msgid "There are no menus in your site."
+msgstr "आपकी साइट में कोई मेनू नहीं है।"
+
+#: includes/settings/settings-footer.php:572
+#: includes/settings/settings-header.php:588
+msgid "— Select a Menu —"
+msgstr "— एक मेनू का चयन करें —"
+
+#. translators: %s: Link that opens Elementor's "Site Identity" panel.
+#: includes/settings/settings-footer.php:509
+#: includes/settings/settings-header.php:518
+msgid "Go to <a href=\"%s\">Site Identity</a> to manage your site's tagline"
+msgstr "अपनी साइट की टैगलाइन प्रबंधित करने के लिए <a href=\"%s\">साइट आइडेंटिटी</a> पर जाएं"
+
+#: includes/settings/settings-footer.php:379
+#: includes/settings/settings-footer.php:537
+#: includes/settings/settings-footer.php:632
+#: includes/settings/settings-footer.php:694
+#: includes/settings/settings-header.php:381
+#: includes/settings/settings-header.php:546
+#: includes/settings/settings-header.php:727
+msgid "Typography"
+msgstr "टाइपोग्राफी"
+
+#: includes/settings/settings-footer.php:430
+#: includes/settings/settings-footer.php:458
+#: includes/settings/settings-footer.php:522
+#: includes/settings/settings-footer.php:679
+#: includes/settings/settings-header.php:432
+#: includes/settings/settings-header.php:460
+#: includes/settings/settings-header.php:531
+msgid "Text Color"
+msgstr "टेक्स्ट का रंग"
+
+#: includes/settings/settings-footer.php:352
+#: includes/settings/settings-header.php:354
+msgid "Logo Width"
+msgstr "लोगो की चौड़ाई"
+
+#: includes/settings/settings-footer.php:342
+#: includes/settings/settings-header.php:344
+msgid "Title"
+msgstr "शीर्षक"
+
+#: includes/settings/settings-footer.php:341
+#: includes/settings/settings-header.php:343
+msgid "Logo"
+msgstr "लोगो"
+
+#: includes/settings/settings-footer.php:337
+#: includes/settings/settings-header.php:339
+msgid "Type"
+msgstr "प्रकार"
+
+#: includes/settings/settings-footer.php:278
+#: includes/settings/settings-header.php:273
+msgid "Background"
+msgstr "पृष्ठभूमि"
+
+#: includes/settings/settings-footer.php:226
+#: includes/settings/settings-header.php:211
+msgid "Content Width"
+msgstr "विषय वस्तु चौड़ाई"
+
+#: includes/settings/settings-footer.php:214
+#: includes/settings/settings-header.php:199
+msgid "Full Width"
+msgstr "पूर्ण चौड़ाई"
+
+#: includes/settings/settings-footer.php:213
+#: includes/settings/settings-header.php:198
+msgid "Boxed"
+msgstr "बॉक्स्ड"
+
+#: includes/settings/settings-footer.php:211
+#: includes/settings/settings-header.php:196
+msgid "Width"
+msgstr "चौड़ाई"
+
+#: includes/settings/settings-footer.php:129
+#: includes/settings/settings-header.php:114
+msgid "Centered"
+msgstr "केंद्रित"
+
+#: includes/settings/settings-footer.php:125
+#: includes/settings/settings-header.php:110
+msgid "Inverted"
+msgstr "उल्टे"
+
+#: includes/settings/settings-footer.php:133
+#: includes/settings/settings-header.php:118
+msgid "Default"
+msgstr "डिफ़ॉल्ट"
+
+#: includes/settings/settings-footer.php:122
+#: includes/settings/settings-header.php:107
+msgid "Layout"
+msgstr "लेआउट"
+
+#: includes/settings/settings-footer.php:90
+#: includes/settings/settings-footer.php:653
+msgid "Copyright"
+msgstr "कॉपीराइट"
+
+#: includes/settings/settings-footer.php:78
+#: includes/settings/settings-footer.php:563
+#: includes/settings/settings-footer.php:610
+#: includes/settings/settings-header.php:77
+#: includes/settings/settings-header.php:572
+#: includes/settings/settings-header.php:626
+#: template-parts/dynamic-header.php:62
+msgid "Menu"
+msgstr "मेनू"
+
+#: includes/settings/settings-footer.php:66
+#: includes/settings/settings-footer.php:495
+#: includes/settings/settings-header.php:66
+#: includes/settings/settings-header.php:497
+msgid "Tagline"
+msgstr "टैगलाइन"
+
+#: includes/settings/settings-footer.php:57
+#: includes/settings/settings-footer.php:69
+#: includes/settings/settings-footer.php:81
+#: includes/settings/settings-footer.php:93
+#: includes/settings/settings-header.php:58
+#: includes/settings/settings-header.php:69
+#: includes/settings/settings-header.php:80
+msgid "Hide"
+msgstr "छुपायें"
+
+#: includes/settings/settings-footer.php:56
+#: includes/settings/settings-footer.php:68
+#: includes/settings/settings-footer.php:80
+#: includes/settings/settings-footer.php:92
+#: includes/settings/settings-header.php:57
+#: includes/settings/settings-header.php:68
+#: includes/settings/settings-header.php:79
+msgid "Show"
+msgstr "दिखायें"
+
+#: includes/settings/settings-footer.php:54
+#: includes/settings/settings-footer.php:291
+#: includes/settings/settings-header.php:55
+#: includes/settings/settings-header.php:286
+msgid "Site Logo"
+msgstr "साइट लोगो"
+
+#. translators: %s: Link that opens Elementor's "Site Identity" panel.
+#: includes/settings/settings-footer.php:305
+#: includes/settings/settings-header.php:307
+msgid "Go to <a href=\"%s\">Site Identity</a> to manage your site's logo"
+msgstr "अपनी साइट के लोगो को प्रबंधित करने के लिए <a href=\"%s\">साइट आइडेंटिटी</a> पर जाएं"
+
+#: functions.php:43 includes/settings/settings-footer.php:46
+msgid "Footer"
+msgstr "फुटर"
+
+#: functions.php:42 includes/settings/settings-header.php:47
+msgid "Header"
+msgstr "हेडर"
+
+#: includes/customizer/customizer-action-links.php:67
+#: includes/customizer/customizer-action-links.php:69
+#: modules/admin-home/rest/admin-config.php:49
+msgid "Activate Elementor"
+msgstr "एलिमेंटर को सक्रिय करें"
+
+#: modules/admin-home/rest/admin-config.php:57
+msgid "Thanks for installing the Hello Theme!"
+msgstr "हैलो थीम इंस्टॉल करने के लिए धन्यवाद!"
+
+#: includes/customizer/customizer-action-links.php:48
+#: includes/customizer/customizer-action-links.php:50
+#: modules/admin-home/rest/admin-config.php:52
+msgid "Install Elementor"
+msgstr "एलिमेंटर स्थापित करें"
+
+#: comments.php:32
+msgctxt "comments title"
+msgid "One Response"
+msgstr "एक प्रतिक्रिया"
+
+#: template-parts/search.php:43
+msgid "It seems we can't find what you're looking for."
+msgstr "ऐसा लगता है कि हम वह नहीं पा रहे हैं जो आप खोज रहे हैं।"
+
+#: template-parts/dynamic-footer.php:33 template-parts/dynamic-header.php:39
+#: template-parts/header.php:30
+msgid "Home"
+msgstr "होम"
+
+#: template-parts/search.php:17
+msgid "Search results for: "
+msgstr "खोज परिणाम के लिए :"
+
+#: template-parts/404.php:21
+msgid "It looks like nothing was found at this location."
+msgstr "ऐसा लग रहा है कि इस स्थान पर कुछ भी नहीं मिला।"
+
+#: template-parts/404.php:16
+msgid "The page can&rsquo;t be found."
+msgstr "पृष्ठ पाया नहीं जा सकता है।"
+
+#: template-parts/single.php:30
+msgid "Tagged "
+msgstr "टैग किया गया"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://elementor.com/hello-theme/?utm_source=wp-themes&utm_campaign=theme-uri&utm_medium=wp-dash"
+msgstr "https://elementor.com/hello-theme/?utm_source=wp-themes&utm_campaign=theme-uri&utm_medium=wp-dash"
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://elementor.com/?utm_source=wp-themes&utm_campaign=author-uri&utm_medium=wp-dash"
+msgstr "https://elementor.com/?utm_source=wp-themes&utm_campaign=author-uri&utm_medium=wp-dash"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "Elementor Team"
+msgstr "एलेमेंटर टीम"

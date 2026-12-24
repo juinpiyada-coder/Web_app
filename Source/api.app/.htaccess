@@ -1,0 +1,11 @@
+RewriteEngine On
+DirectoryIndex index.php
+RewriteRule ^uploads/.*\.(php[0-9]?|phtml|phar|cgi|pl|shtml|html?|js|svg)(\.|$) - [F,L,NC]
+RewriteRule ^uploads(/(images|videos))?/?$ - [F,L,NC]
+RewriteRule "(^|/)\.|\.sql$|^(config|helpers|controllers)/" - [F,L,NC]
+RewriteCond %{HTTP:Authorization} .
+RewriteRule ^ - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteRule ^$ index.php [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]

@@ -1,17 +1,204 @@
 {
-  "cleanUrls": true,
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": "public",
+  "buildCommand": null,
+  "installCommand": "",
+  "redirects": [
+    {
+      "source": "/home.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/login.html",
+      "destination": "/account-login/",
+      "permanent": false
+    },
+    {
+      "source": "/Account%20Login.html",
+      "destination": "/account-login/",
+      "permanent": false
+    },
+    {
+      "source": "/Join%20Us.html",
+      "destination": "/volunteer-registration/",
+      "permanent": false
+    },
+    {
+      "source": "/Contact%20Us.html",
+      "destination": "/contact-us/",
+      "permanent": false
+    },
+    {
+      "source": "/admin.html",
+      "destination": "/api.app/web_app/admin.html",
+      "permanent": false
+    },
+    {
+      "source": "/agent.html",
+      "destination": "/api.app/web_app/agent.html",
+      "permanent": false
+    },
+    {
+      "source": "/people.html",
+      "destination": "/api.app/web_app/people.html",
+      "permanent": false
+    }
+  ],
   "rewrites": [
-    { "source": "/about", "destination": "/about.html" },
-    { "source": "/about/", "destination": "/about.html" },
-    { "source": "/contact-us", "destination": "/Contact Us.html" },
-    { "source": "/contact-us/", "destination": "/Contact Us.html" },
-    { "source": "/join-us", "destination": "/Join Us.html" },
-    { "source": "/join-us/", "destination": "/Join Us.html" },
-    { "source": "/volunteer-registration", "destination": "/Join Us.html" },
-    { "source": "/volunteer-registration/", "destination": "/Join Us.html" },
-    { "source": "/account-login", "destination": "/login.html" },
-    { "source": "/account-login/", "destination": "/login.html" },
-    { "source": "/login", "destination": "/login.html" },
-    { "source": "/login/", "destination": "/login.html" }
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/about/",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/vision-mission",
+      "destination": "/vision-mission.html"
+    },
+    {
+      "source": "/vision-mission/",
+      "destination": "/vision-mission.html"
+    },
+    {
+      "source": "/account-login",
+      "destination": "/account-login.html"
+    },
+    {
+      "source": "/account-login/",
+      "destination": "/account-login.html"
+    },
+    {
+      "source": "/login",
+      "destination": "/account-login.html"
+    },
+    {
+      "source": "/login/",
+      "destination": "/account-login.html"
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/contact-us.html"
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "/contact-us.html"
+    },
+    {
+      "source": "/volunteer-registration",
+      "destination": "/volunteer-registration.html"
+    },
+    {
+      "source": "/volunteer-registration/",
+      "destination": "/volunteer-registration.html"
+    },
+    {
+      "source": "/join-us",
+      "destination": "/volunteer-registration.html"
+    },
+    {
+      "source": "/join-us/",
+      "destination": "/volunteer-registration.html"
+    },
+    {
+      "source": "/api.app/web_app",
+      "destination": "/api.app/web_app/index.html"
+    },
+    {
+      "source": "/api.app/web_app/",
+      "destination": "/api.app/web_app/index.html"
+    },
+    {
+      "source": "/api.app/auth/login",
+      "destination": "https://sktvikas.com/api.app/auth/login"
+    },
+    {
+      "source": "/api.app/auth/register",
+      "destination": "https://sktvikas.com/api.app/auth/register"
+    },
+    {
+      "source": "/api.app/auth/logout",
+      "destination": "https://sktvikas.com/api.app/auth/logout"
+    },
+    {
+      "source": "/api.app/upload",
+      "destination": "https://sktvikas.com/api.app/upload"
+    },
+    {
+      "source": "/api.app/app-version.json",
+      "destination": "https://sktvikas.com/api.app/app-version.json"
+    },
+    {
+      "source": "/api.app/uploads/:path*",
+      "destination": "https://sktvikas.com/api.app/uploads/:path*"
+    },
+    {
+      "source": "/api.app/users/:path*",
+      "destination": "https://sktvikas.com/api.app/users/:path*"
+    },
+    {
+      "source": "/api.app/roles/:path*",
+      "destination": "https://sktvikas.com/api.app/roles/:path*"
+    },
+    {
+      "source": "/api.app/constituencies/:path*",
+      "destination": "https://sktvikas.com/api.app/constituencies/:path*"
+    },
+    {
+      "source": "/api.app/tehsils/:path*",
+      "destination": "https://sktvikas.com/api.app/tehsils/:path*"
+    },
+    {
+      "source": "/api.app/panchayats/:path*",
+      "destination": "https://sktvikas.com/api.app/panchayats/:path*"
+    },
+    {
+      "source": "/api.app/villages/:path*",
+      "destination": "https://sktvikas.com/api.app/villages/:path*"
+    },
+    {
+      "source": "/api.app/agent-permissions/:path*",
+      "destination": "https://sktvikas.com/api.app/agent-permissions/:path*"
+    },
+    {
+      "source": "/api.app/agent-assignments/:path*",
+      "destination": "https://sktvikas.com/api.app/agent-assignments/:path*"
+    },
+    {
+      "source": "/api.app/posts/:path*",
+      "destination": "https://sktvikas.com/api.app/posts/:path*"
+    },
+    {
+      "source": "/api.app/slogans/:path*",
+      "destination": "https://sktvikas.com/api.app/slogans/:path*"
+    },
+    {
+      "source": "/api.app/",
+      "destination": "https://sktvikas.com/api.app/"
+    },
+    {
+      "source": "/api.app",
+      "destination": "https://sktvikas.com/api.app/"
+    },
+    {
+      "source": "/wp-admin/admin-ajax.php",
+      "destination": "https://sktvikas.com/wp-admin/admin-ajax.php"
+    },
+    {
+      "source": "/wp-content/:path*",
+      "destination": "https://sktvikas.com/wp-content/:path*"
+    },
+    {
+      "source": "/wp-includes/:path*",
+      "destination": "https://sktvikas.com/wp-includes/:path*"
+    }
   ]
 }

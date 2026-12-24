@@ -1,0 +1,349 @@
+.elementor-59 .elementor-element.elementor-element-7e947a0{--display:flex;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--justify-content:flex-end;--align-items:center;--gap:15px 15px;--row-gap:15px;--column-gap:15px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-59 .elementor-element.elementor-element-7935654{--display:flex;}.elementor-widget-image .widget-image-caption{color:var( --e-global-color-text );font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-weight:var( --e-global-typography-text-font-weight );}.elementor-59 .elementor-element.elementor-element-2b78dd4:not( .elementor-widget-image ), .elementor-59 .elementor-element.elementor-element-2b78dd4.elementor-widget-image img{-webkit-mask-image:url( https://sktvikas.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg );-webkit-mask-size:contain;-webkit-mask-position:center center;-webkit-mask-repeat:no-repeat;}.elementor-59 .elementor-element.elementor-element-7489b00{--display:flex;--gap:20px 20px;--row-gap:20px;--column-gap:20px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-widget-nav-menu .elementor-nav-menu .elementor-item{font-family:var( --e-global-typography-primary-font-family ), Sans-serif;font-weight:var( --e-global-typography-primary-font-weight );}.elementor-widget-nav-menu .elementor-nav-menu--main .elementor-item{color:var( --e-global-color-text );fill:var( --e-global-color-text );}.elementor-widget-nav-menu .elementor-nav-menu--main .elementor-item:hover,
+					.elementor-widget-nav-menu .elementor-nav-menu--main .elementor-item.elementor-item-active,
+					.elementor-widget-nav-menu .elementor-nav-menu--main .elementor-item.highlighted,
+					.elementor-widget-nav-menu .elementor-nav-menu--main .elementor-item:focus{color:var( --e-global-color-accent );fill:var( --e-global-color-accent );}.elementor-widget-nav-menu .elementor-nav-menu--main:not(.e--pointer-framed) .elementor-item:before,
+					.elementor-widget-nav-menu .elementor-nav-menu--main:not(.e--pointer-framed) .elementor-item:after{background-color:var( --e-global-color-accent );}.elementor-widget-nav-menu .e--pointer-framed .elementor-item:before,
+					.elementor-widget-nav-menu .e--pointer-framed .elementor-item:after{border-color:var( --e-global-color-accent );}.elementor-widget-nav-menu{--e-nav-menu-divider-color:var( --e-global-color-text );}.elementor-widget-nav-menu .elementor-nav-menu--dropdown .elementor-item, .elementor-widget-nav-menu .elementor-nav-menu--dropdown  .elementor-sub-item{font-family:var( --e-global-typography-accent-font-family ), Sans-serif;font-weight:var( --e-global-typography-accent-font-weight );}.elementor-59 .elementor-element.elementor-element-e711e0a .elementor-menu-toggle{margin-right:auto;}.elementor-59 .elementor-element.elementor-element-e711e0a .elementor-nav-menu .elementor-item{font-family:"Fredoka", Sans-serif;font-size:17px;font-weight:500;}.elementor-59 .elementor-element.elementor-element-e711e0a .elementor-nav-menu--main .elementor-item{color:var( --e-global-color-a26ed03 );fill:var( --e-global-color-a26ed03 );padding-left:15px;padding-right:15px;padding-top:10px;padding-bottom:10px;}.elementor-59 .elementor-element.elementor-element-e711e0a .elementor-nav-menu--main .elementor-item:hover,
+					.elementor-59 .elementor-element.elementor-element-e711e0a .elementor-nav-menu--main .elementor-item.elementor-item-active,
+					.elementor-59 .elementor-element.elementor-element-e711e0a .elementor-nav-menu--main .elementor-item.highlighted,
+					.elementor-59 .elementor-element.elementor-element-e711e0a .elementor-nav-menu--main .elementor-item:focus{color:#fff;}.elementor-59 .elementor-element.elementor-element-e711e0a .elementor-nav-menu--main:not(.e--pointer-framed) .elementor-item:before,
+					.elementor-59 .elementor-element.elementor-element-e711e0a .elementor-nav-menu--main:not(.e--pointer-framed) .elementor-item:after{background-color:var( --e-global-color-67714f7 );}.elementor-59 .elementor-element.elementor-element-e711e0a .e--pointer-framed .elementor-item:before,
+					.elementor-59 .elementor-element.elementor-element-e711e0a .e--pointer-framed .elementor-item:after{border-color:var( --e-global-color-67714f7 );}.elementor-59 .elementor-element.elementor-element-e711e0a .elementor-nav-menu--main .elementor-item.elementor-item-active{color:var( --e-global-color-fdc4753 );}.elementor-59 .elementor-element.elementor-element-e711e0a .elementor-nav-menu--main:not(.e--pointer-framed) .elementor-item.elementor-item-active:before,
+					.elementor-59 .elementor-element.elementor-element-e711e0a .elementor-nav-menu--main:not(.e--pointer-framed) .elementor-item.elementor-item-active:after{background-color:var( --e-global-color-67714f7 );}.elementor-59 .elementor-element.elementor-element-e711e0a .e--pointer-framed .elementor-item.elementor-item-active:before,
+					.elementor-59 .elementor-element.elementor-element-e711e0a .e--pointer-framed .elementor-item.elementor-item-active:after{border-color:var( --e-global-color-67714f7 );}.elementor-59 .elementor-element.elementor-element-e711e0a{--e-nav-menu-horizontal-menu-item-margin:calc( 10px / 2 );}.elementor-59 .elementor-element.elementor-element-e711e0a .elementor-nav-menu--main:not(.elementor-nav-menu--layout-horizontal) .elementor-nav-menu > li:not(:last-child){margin-bottom:10px;}.elementor-59 .elementor-element.elementor-element-e711e0a .elementor-item:before{border-radius:10px;}.elementor-59 .elementor-element.elementor-element-e711e0a .e--animation-shutter-in-horizontal .elementor-item:before{border-radius:10px 10px 0 0;}.elementor-59 .elementor-element.elementor-element-e711e0a .e--animation-shutter-in-horizontal .elementor-item:after{border-radius:0 0 10px 10px;}.elementor-59 .elementor-element.elementor-element-e711e0a .e--animation-shutter-in-vertical .elementor-item:before{border-radius:0 10px 10px 0;}.elementor-59 .elementor-element.elementor-element-e711e0a .e--animation-shutter-in-vertical .elementor-item:after{border-radius:10px 0 0 10px;}.elementor-theme-builder-content-area{height:400px;}.elementor-location-header:before, .elementor-location-footer:before{content:"";display:table;clear:both;}@media(min-width:768px){.elementor-59 .elementor-element.elementor-element-7935654{--width:10%;}.elementor-59 .elementor-element.elementor-element-7489b00{--width:90%;}}@media(max-width:767px){.elementor-59 .elementor-element.elementor-element-7e947a0{--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;}.elementor-59 .elementor-element.elementor-element-7935654{--width:30%;--padding-top:10px;--padding-bottom:10px;--padding-left:10px;--padding-right:10px;}.elementor-59 .elementor-element.elementor-element-7489b00{--width:25%;}.elementor-59 .elementor-element.elementor-element-e711e0a{padding:5px 15px 5px 15px;--e-nav-menu-horizontal-menu-item-margin:calc( 5px / 2 );--nav-menu-icon-size:25px;}.elementor-59 .elementor-element.elementor-element-e711e0a .elementor-nav-menu--main .elementor-item{padding-left:5px;padding-right:5px;padding-top:5px;padding-bottom:5px;}.elementor-59 .elementor-element.elementor-element-e711e0a .elementor-nav-menu--main:not(.elementor-nav-menu--layout-horizontal) .elementor-nav-menu > li:not(:last-child){margin-bottom:5px;}.elementor-59 .elementor-element.elementor-element-e711e0a .elementor-nav-menu--main > .elementor-nav-menu > li > .elementor-nav-menu--dropdown, .elementor-59 .elementor-element.elementor-element-e711e0a .elementor-nav-menu__container.elementor-nav-menu--dropdown{margin-top:0px !important;}.elementor-59 .elementor-element.elementor-element-e711e0a .elementor-menu-toggle{border-width:1px;border-radius:10px;}}/* Start custom CSS for container, class: .elementor-element-7e947a0 */@media (max-width: 767px) {
+  header.elementor-59 .elementor-element-7e947a0 {
+    --skt-mobile-header-edge: 16px;
+    background: #fff;
+    position: relative;
+    z-index: 30;
+  }
+  header.elementor-59 .elementor-element-7e947a0 > .e-con-inner {
+    display: flex;
+    align-items: center;
+    flex-flow: row nowrap;
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 10px var(--skt-mobile-header-edge);
+    min-height: 68px;
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+  }
+  header.elementor-59 .elementor-element-7e947a0 .elementor-element-7935654 {
+    order: 1;
+    flex: 0 0 48px;
+    width: 48px;
+    margin: 0 auto 0 0;
+    padding: 0;
+  }
+  header.elementor-59 .elementor-element-2b78dd4 img {
+    display: block;
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 1px solid #e3e9f3;
+    box-sizing: border-box;
+  }
+  header.elementor-59 .elementor-element-7e947a0 .elementor-element-8dc7023 {
+    order: 2;
+    width: auto;
+    flex: 0 0 auto;
+    padding: 0;
+    margin: 0;
+  }
+  header.elementor-59 .elementor-element-8dc7023 .elementor-element-d7a2cf8 a.elementor-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    min-width: 116px;
+    min-height: 44px;
+    padding: 0 15px !important;
+    border: 0;
+    border-radius: 15px;
+    box-shadow: none;
+    background: #f45109;
+    color: #fff;
+    font-family: Poppins, system-ui, sans-serif;
+    font-size: 14px !important;
+    font-weight: 600;
+    line-height: 1.25;
+    box-sizing: border-box;
+  }
+  header.elementor-59 .elementor-element-8dc7023 .elementor-button-content-wrapper {
+    gap: 7px;
+    align-items: center;
+  }
+  header.elementor-59 .elementor-element-8dc7023 .elementor-button-icon {
+    display: flex;
+    margin: 0;
+    font-size: 15px;
+  }
+  header.elementor-59 .elementor-element-8dc7023 a.elementor-button:active {
+    background: #ce4204;
+  }
+  header.elementor-59 .elementor-element-7e947a0 .elementor-element-7489b00 {
+    order: 3;
+    flex: 0 0 44px;
+    width: 44px;
+    margin: 0;
+    padding: 0;
+  }
+  header.elementor-59 .elementor-element-7489b00 .elementor-element-e711e0a {
+    position: relative;
+    width: 44px;
+    padding: 0;
+    margin: 0;
+    --nav-menu-icon-size: 22px;
+    --nav-menu-icon-color: #082b5c;
+  }
+  header.elementor-59 .elementor-element-e711e0a .elementor-menu-toggle {
+    width: 44px;
+    height: 44px;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: #eef3fa;
+    color: #082b5c;
+    border: 1px solid #d2deef;
+    border-radius: 11px;
+  }
+  header.elementor-59 .elementor-element-e711e0a .elementor-menu-toggle svg {
+    fill: currentColor;
+    width: 22px;
+    height: 22px;
+  }
+  header.elementor-59 .elementor-element-e711e0a .elementor-menu-toggle.elementor-active {
+    background: #082b5c;
+    color: #fff;
+  }
+  header.elementor-59 .elementor-element-e711e0a nav.elementor-nav-menu--dropdown {
+    top: calc(100% + 12px) !important;
+    left: auto !important;
+    right: 0 !important;
+    width: min(320px, calc(100vw - 32px)) !important;
+    margin: 0;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 28px #082b5c26, 0 0 0 1px #e0e8f4;
+  }
+  header.elementor-59 .elementor-element-e711e0a nav.elementor-nav-menu--dropdown .elementor-item {
+    min-height: 48px;
+    padding: 12px 18px;
+    line-height: 1.4;
+  }
+  header.elementor-59 .elementor-element-e711e0a .elementor-menu-toggle:focus-visible,
+  header.elementor-59 .elementor-element-8dc7023 a.elementor-button:focus-visible {
+    outline: 2px solid #082b5c;
+    outline-offset: 3px;
+  }
+}
+@media (min-width: 1025px) {
+  header.elementor-59 .elementor-element-7e947a0 > .e-con-inner {
+    position: relative;
+  }
+  header.elementor-59 .elementor-element-7e947a0 .elementor-element-7489b00 {
+    position: static;
+  }
+  header.elementor-59 .elementor-element-7489b00 .elementor-element-e711e0a {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: max-content;
+    height: max-content;
+  }
+  header.elementor-59 .elementor-element-8dc7023 .elementor-element-d7a2cf8 {
+    align-self: flex-end;
+    width: max-content;
+    margin-inline-end: 10px;
+  }
+}
+@media (min-width: 1025px) {
+  header.elementor-59 .elementor-element-7e947a0 .elementor-element-7935654 {
+    padding-block: 8px;
+  }
+  header.elementor-59 .elementor-element-7935654 .elementor-element-2b78dd4 img {
+    display: block;
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 0 0;
+    object-fit: cover;
+  }
+  header.elementor-59 .elementor-element.elementor-element-e711e0a .elementor-nav-menu--main > ul.elementor-nav-menu > li > a.elementor-item {
+    font-size: 19px;
+    line-height: 22px;
+  }
+}
+/* SKT profile tab */
+header.elementor-59 .elementor-element-8dc7023 .elementor-element-d7a2cf8 a.elementor-button {
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  min-height:52px;
+  min-width:154px;
+  padding:9px 19px !important;
+  box-sizing:border-box;
+  font:600 17px/1.3 Poppins,system-ui,sans-serif;
+  white-space:nowrap;
+  letter-spacing:normal;
+  color:#092755;
+  background:#fff;
+  box-shadow:0 3px 14px #07255610;
+  border:1px solid #dbe4ef;
+  border-radius:12px;
+  transition:background .16s,color .16s,border-color .16s;
+}
+header.elementor-59 .elementor-element-d7a2cf8 .elementor-button-content-wrapper {
+  display:flex;flex-direction:row;align-items:center;justify-content:center;gap:10px
+}
+header.elementor-59 .elementor-element-8dc7023 .elementor-element-d7a2cf8 .elementor-button-icon {
+  display:flex;align-items:center;justify-content:center;margin:0;font-size:21px;color:#e95007
+}
+header.elementor-59 .elementor-element-d7a2cf8 .elementor-button-icon svg {
+  width:1em;height:1em;fill:currentColor
+}
+header.elementor-59 .elementor-element-8dc7023 .elementor-element-d7a2cf8 a.elementor-button:hover,
+header.elementor-59 .elementor-element-8dc7023 .elementor-element-d7a2cf8 a.elementor-button:focus-visible,
+body.page-id-184 header.elementor-59 .elementor-element-8dc7023 .elementor-element-d7a2cf8 a.elementor-button {
+  background:#082b5c;color:white;border-color:#082b5c
+}
+header.elementor-59 .elementor-element-8dc7023 .elementor-element-d7a2cf8 a:is(:hover,:focus-visible) .elementor-button-icon,
+body.page-id-184 header.elementor-59 .elementor-element-8dc7023 .elementor-element-d7a2cf8 .elementor-button-icon {color:white}
+@media (max-width:1024px) {
+  header.elementor-59 .elementor-element-8dc7023 .elementor-element-d7a2cf8 a.elementor-button {
+    min-width:125px;font-size:15px !important;padding:6px 13px !important;min-height:46px;
+  }
+}
+@media (max-width:767px) {
+  header.elementor-59 .elementor-element-8dc7023 .elementor-element-d7a2cf8 a.elementor-button {
+    min-width:94px;min-height:50px;padding:4px 12px !important;font-size:13px !important;
+    border-radius:10px;line-height:1.2
+  }
+  header.elementor-59 .elementor-element-8dc7023 .elementor-element-d7a2cf8 .elementor-button-content-wrapper {
+    flex-direction:column;gap:3px
+  }
+  header.elementor-59 .elementor-element-8dc7023 .elementor-element-d7a2cf8 .elementor-button-icon {font-size:19px}
+}
+/* SKT election symbol, shared header 59 */
+header.elementor-59 .elementor-element-7e947a0 > .e-con-inner {
+  display:grid !important;
+  grid-template-columns:64px minmax(0,1fr) 64px !important;
+  align-items:center;
+  column-gap:12px;
+  width:min(1140px,calc(100% - 40px)) !important;
+}
+header.elementor-59 .elementor-element-7e947a0 .elementor-element-7935654 {
+  width:64px !important;
+  margin:0;
+  padding-inline:0 !important;
+}
+header.elementor-59 .elementor-element-7935654 .elementor-element-2b78dd4 {
+  width:100%;
+  padding:0;
+}
+header.elementor-59 .elementor-element-7935654 .elementor-element-2b78dd4 img {
+  width:100% !important;
+  height:auto !important;
+  aspect-ratio:1/1;
+  object-fit:cover;
+  border-radius:50%;
+}
+header.elementor-59 .elementor-element-7e947a0 .elementor-element-7489b00 {
+  width:100% !important;
+  justify-self:center;
+  margin:0;
+}
+header.elementor-59 nav.elementor-nav-menu--main > ul.elementor-nav-menu {
+  justify-content:center;
+  margin:auto !important;
+}
+header.elementor-59 .elementor-element-7e947a0 .skt-header-ballot {
+  --skt-emblem-size:64px;
+  --skt-emblem-text:16px;
+  order:5;
+  justify-self:end;
+  align-self:center;
+  width:var(--skt-emblem-size);
+  height:var(--skt-emblem-size);
+  padding:0;
+  margin:0;
+}
+header.elementor-59 .skt-header-ballot .elementor-shortcode {
+  font-size:0;
+  line-height:0;
+}
+header.elementor-59 .skt-header-ballot .skt-symbol,
+header.elementor-59 .skt-header-ballot .elementor-shortcode:not(:has(.skt-symbol))::before {
+  box-sizing:border-box;
+  display:grid;
+  place-items:center;
+  width:var(--skt-emblem-size);
+  height:var(--skt-emblem-size);
+  text-align:center;
+  color:#082b5c;
+  font:700 var(--skt-emblem-text)/1.15 "Noto Sans Devanagari","Nirmala UI",sans-serif;
+}
+header.elementor-59 .skt-header-ballot .skt-symbol-empty,
+header.elementor-59 .skt-header-ballot .elementor-shortcode:not(:has(.skt-symbol))::before {
+  background:#fff9f4;
+  border:1.7px dashed #ef712b;
+  border-radius:50%;
+  padding-top:.22em;
+}
+header.elementor-59 .skt-header-ballot .elementor-shortcode:not(:has(.skt-symbol))::before {
+  content:"चुनाव चिन्ह";
+  padding-inline:4px;
+}
+header.elementor-59 .skt-header-ballot .skt-symbol img.skt-symbol-image {
+  width:100%;
+  height:100%;
+  max-width:var(--skt-emblem-size);
+  max-height:var(--skt-emblem-size);
+  display:block;
+  object-fit:contain;
+  border-radius:0;
+}
+@media(max-width:1024px) {
+  header.elementor-59 .elementor-element-7e947a0 > .e-con-inner {
+    grid-template-columns:minmax(0,1fr) 44px 48px !important;
+    gap:14px !important;
+    padding:10px 16px;
+    width:100% !important;
+    max-width:none;
+    min-height:68px;
+  }
+  header.elementor-59 .elementor-element-7e947a0 .elementor-element-7935654 {
+    width:48px !important;
+    padding:0;
+    order:1;
+  }
+  header.elementor-59 .elementor-element-7e947a0 .skt-header-ballot {
+    --skt-emblem-size:48px;
+    --skt-emblem-text:13px;
+  }
+  header.elementor-59 .elementor-element-7e947a0 .elementor-element-7489b00 {
+    order:3;
+    padding:0;
+  }
+  header.elementor-59 .elementor-element-7489b00 .elementor-element-e711e0a {
+    width:44px;
+    margin:0;
+    padding:0;
+    position:relative;
+  }
+  header.elementor-59 .elementor-element-e711e0a .elementor-menu-toggle {
+    width:44px;
+    height:44px;
+    margin:0;
+    padding:0;
+  }
+  header.elementor-59 .elementor-element-e711e0a nav.elementor-nav-menu--dropdown {
+    top:calc(100% + 12px) !important;
+    left:auto !important;
+    right:-62px !important;
+    width:min(320px,calc(100vw - 32px)) !important;
+    margin:0;
+    z-index:100;
+  }
+}/* End custom CSS */

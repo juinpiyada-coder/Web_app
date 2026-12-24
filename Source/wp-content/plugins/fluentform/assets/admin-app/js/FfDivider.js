@@ -1,0 +1,1 @@
+import{_ as r}from"./FfIconButton.js?ver=7.0.1";import{o as e,c as o}from"./runtime-core.esm-bundler.js?ver=7.0.1";const t={name:"FfDivider"},s={"data-test":"settings-divider",class:"m-0 h-px w-full shrink-0 border-0 bg-stroke-soft dark:bg-dark-border",role:"separator"};function a(c,n,i,d,p,_){return e(),o("hr",s)}const l=r(t,[["render",a]]);export{l as F};

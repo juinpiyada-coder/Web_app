@@ -1,0 +1,125 @@
+// SKT Vikas — Election Symbol. Used by the shared Elementor header.
+defined( 'ABSPATH' ) || exit;
+
+( static function () {
+    $option = 'skt_header_symbol_id';
+    $page = 'skt-election-symbol';
+    $can_manage = static function () {
+        return current_user_can( 'manage_options' ) && current_user_can( 'upload_files' )
+            && ( in_array( 'administrator', (array) wp_get_current_user()->roles, true )
+                 || ( is_multisite() && is_super_admin() ) );
+    };
+    $valid = static function ( $id ) {
+        return $id > 0 && 'attachment' === get_post_type( $id )
+            && 'publish' === get_post_status( $id )
+            && in_array( get_post_mime_type( $id ), array( 'image/png', 'image/jpeg', 'image/webp' ), true )
+            && wp_attachment_is_image( $id ) && wp_get_attachment_image_url( $id, 'medium' );
+    };
+    $render = static function () use ( $option, $valid ) {
+        $id = absint( get_option( $option, 0 ) );
+        if ( $valid( $id ) ) {
+            $image = wp_get_attachment_image( $id, 'medium', false, array(
+                'class' => 'skt-symbol-image', 'alt' => 'चुनाव चिन्ह', 'loading' => 'eager',
+                'decoding' => 'async', 'sizes' => '(max-width: 767px) 48px, 64px',
+            ) );
+            if ( $image ) {
+                return '<span class="skt-symbol skt-symbol-set" lang="hi">' . $image . '</span>';
+            }
+        }
+        return '<span class="skt-symbol skt-symbol-empty" lang="hi"><span>चुनाव<br>चिन्ह</span></span>';
+    };
+    add_shortcode( 'skt_header_election_symbol', $render );
+
+    if ( ! is_admin() ) {
+        return;
+    }
+    $settings = static function () use ( $can_manage, $option, $valid, $page ) {
+        if ( ! $can_manage() ) {
+            wp_die( 'Only site administrators may change the election symbol.', '', array( 'response' => 403 ) );
+        }
+        $id = absint( get_option( $option, 0 ) );
+        if ( ! $valid( $id ) ) { $id = 0; }
+        echo '<div class="wrap"><h1>Election Symbol <span lang="hi">· चुनाव चिन्ह</span></h1>';
+        if ( isset( $_GET['skt_saved'] ) && '1' === $_GET['skt_saved'] ) {
+            echo '<div class="notice notice-success is-dismissible"><p>Header updated. <a href="' . esc_url( home_url( '/' ) ) . '">View website</a></p></div>';
+        }
+        echo '<p>This symbol appears opposite the profile photo in the website header on desktop and mobile.</p>';
+        echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">';
+        wp_nonce_field( 'skt_save_header_symbol', 'skt_symbol_nonce' );
+        echo '<input type="hidden" name="action" value="skt_save_header_symbol">';
+        echo '<input type="hidden" id="skt-symbol-id" name="attachment_id" value="' . esc_attr( $id ) . '">';
+        echo '<div id="skt-symbol-preview" style="display:grid;place-items:center;width:124px;height:124px;margin:20px 0;border:2px dashed #ef712b;border-radius:50%;background:#fff9f4;color:#082b5c;font-size:24px;line-height:1.2;text-align:center">';
+        echo '<strong lang="hi"' . ( $id ? ' hidden' : '' ) . '>चुनाव<br>चिन्ह</strong>';
+        echo '<img style="width:104px;height:104px;object-fit:contain" alt="Symbol preview" ' . ( $id ? 'src="' . esc_url( wp_get_attachment_image_url( $id, 'medium' ) ) . '"' : 'hidden' ) . '></div>';
+        echo '<p><button type="button" class="button" id="skt-symbol-choose">Upload or select image</button> ';
+        echo '<button type="button" class="button-link" style="margin-left:12px" id="skt-symbol-clear">Use text instead</button></p>';
+        echo '<p class="description">Select a PNG, JPEG or WebP image. Save to replace the Hindi text everywhere in the website header. Using text keeps your file in the Media Library.</p>';
+        echo '<p id="skt-symbol-status" role="status" aria-live="polite"></p>';
+        submit_button( 'Save Symbol' );
+        echo '</form></div>';
+        echo <<<'SKTJS'
+<script>
+(function(){
+    const choose = document.getElementById('skt-symbol-choose');
+    const input = document.getElementById('skt-symbol-id');
+    const image = document.querySelector('#skt-symbol-preview img');
+    const label = document.querySelector('#skt-symbol-preview strong');
+    const status = document.getElementById('skt-symbol-status');
+    let picker;
+    choose.addEventListener('click', function(){
+        if (!picker) {
+            picker = wp.media({title:'Select election symbol', button:{text:'Use this image'}, library:{type:'image'}, multiple:false});
+            picker.on('select', function(){
+                const file = picker.state().get('selection').first().toJSON();
+                if (!['image/jpeg','image/png','image/webp'].includes(file.mime) || !file.id || !file.url) {
+                    status.textContent = 'Please select a PNG, JPEG or WebP image.';
+                    return;
+                }
+                input.value = file.id;
+                image.src = file.sizes && file.sizes.medium ? file.sizes.medium.url : file.url;
+                image.hidden = false;
+                label.hidden = true;
+                status.textContent = 'Preview only. Select Save Symbol to update the website.';
+            });
+        }
+        picker.open();
+    });
+    document.getElementById('skt-symbol-clear').addEventListener('click', function(){
+        input.value = '0';
+        image.hidden = true;
+        image.removeAttribute('src');
+        label.hidden = false;
+        status.textContent = 'Select Save Symbol to show the Hindi text instead of the image.';
+    });
+})();
+</script>
+SKTJS;
+    };
+    add_action( 'admin_menu', static function () use ( $page, $settings, $can_manage ) {
+        if ( ! $can_manage() ) { return; }
+        $hook = add_options_page( 'Election Symbol', 'Election Symbol', 'manage_options', $page, $settings );
+        if ( $hook ) {
+            add_action( 'load-' . $hook, static function () { wp_enqueue_media(); } );
+        }
+    } );
+    add_action( 'admin_post_skt_save_header_symbol', static function () use ( $option, $page, $valid, $can_manage ) {
+        if ( ! $can_manage() ) {
+            wp_die( 'Administrator access required.', '', array( 'response' => 403 ) );
+        }
+        check_admin_referer( 'skt_save_header_symbol', 'skt_symbol_nonce' );
+        $raw = isset( $_POST['attachment_id'] ) && is_string( $_POST['attachment_id'] ) ? wp_unslash( $_POST['attachment_id'] ) : '';
+        $id = filter_var( $raw, FILTER_VALIDATE_INT, array( 'options' => array( 'min_range' => 0 ) ) );
+        if ( false === $id || ( $id && ( ! $valid( $id ) || ! current_user_can( 'edit_post', $id ) ) ) ) {
+            wp_die( 'Choose an available PNG, JPEG or WebP from your Media Library.', '', array( 'response' => 400, 'back_link' => true ) );
+        }
+        $changed = update_option( $option, $id, false );
+        if ( absint( get_option( $option, 0 ) ) !== $id ) {
+            wp_die( 'Could not save the symbol. Please retry.', '', array( 'response' => 500 ) );
+        }
+        if ( $changed ) {
+            do_action( 'litespeed_purge_all' );
+        }
+        wp_safe_redirect( admin_url( 'options-general.php?page=' . $page . '&skt_saved=1' ) );
+        exit;
+    } );
+} )();

@@ -1,0 +1,1 @@
+function f(r,i,t){if(!Array.isArray(r)||r.length<2)return"";const n=r.indexOf(i);return n<0?"":t==="ArrowRight"?r[(n+1)%r.length]:t==="ArrowLeft"?r[(n-1+r.length)%r.length]:t==="Home"?r[0]:t==="End"?r[r.length-1]:""}export{f as t};

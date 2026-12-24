@@ -1,0 +1,1 @@
+const n="https://fluentforms.com/pricing/?utm_source=fluent-forms&utm_medium=free_plugin&utm_campaign=upgrade_pro";function c(e,u=""){const r=e&&e.upgrade_url||n;if(!u)return r;try{const t=new URL(r);return t.searchParams.set("utm_content",u),t.toString()}catch{return r}}export{c as u};

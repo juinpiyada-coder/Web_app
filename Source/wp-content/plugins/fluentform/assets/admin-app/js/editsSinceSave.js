@@ -1,0 +1,1 @@
+const t={data(){return{savedCopy:""}},methods:{rememberSaved(e=JSON.stringify(this.editableState)){this.savedCopy=e,this.dirty=JSON.stringify(this.editableState)!==e},differsFromSaved(){return!!this.saving||JSON.stringify(this.editableState)!==this.savedCopy},savedState(){return this.savedCopy?JSON.parse(this.savedCopy):null}}};export{t as e};

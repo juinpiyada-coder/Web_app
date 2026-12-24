@@ -1,0 +1,1 @@
+function i(n,t,e){const u=String(n??"").trim(),r=Number(u);return u===""||Number.isNaN(r)||String(r)!==u?null:r>=t&&r<=e?r:null}function l(n){const t=String(n??"").trim().match(/^#?([0-9a-f]{6})$/i);return t?`#${t[1].toLowerCase()}`:null}export{l as a,i as t};

@@ -1,0 +1,28 @@
+.elementor-121 .elementor-element.elementor-element-fc70c65{--display:flex;--gap:15px 15px;--row-gap:15px;--column-gap:15px;--padding-top:5px;--padding-bottom:5px;--padding-left:5px;--padding-right:5px;}:root{--page-title-display:none;}/* Start custom CSS for shortcode, class: .elementor-element-6bf8212 */.kc-ad-action-grid b {
+    font-size: 16px;
+    font-weight: 500;
+}
+.kc-ad-stat span {
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+}
+.kc-ad-action-grid em {
+    font-size: 15px;
+    color: #000408;
+    font-style: normal;
+}
+.kc-vd-shell .kc-vd-sidebar a {
+    font-size: 16px;
+    font-weight: 500;
+    min-height: 48px;
+}
+.kc-ad-stat strong {
+    font-size: 30px;
+    font-weight: 500;
+    color: #fff;
+}
+.kc-report-dashboard .kc-vd-table th, .kc-report-dashboard .kc-vd-table td {
+    font-size: 15px;
+    line-height: 1.45;
+}/* End custom CSS */

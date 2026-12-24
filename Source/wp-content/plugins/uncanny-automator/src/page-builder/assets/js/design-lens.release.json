@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "package": {
+    "name": "design-lens",
+    "version": "1.0.1"
+  },
+  "contract": {
+    "version": "1.0.1",
+    "features": [
+      "box-model@1",
+      "compatibility-report@1",
+      "declared-style-value@1",
+      "host-boundary@1",
+      "path-contract@1",
+      "programmatic-hover@1",
+      "programmatic-selection@1",
+      "surface@1",
+      "layout-flex@1",
+      "layout-grid@1",
+      "computed-style@1",
+      "attributes@1",
+      "content@1",
+      "identity@1"
+    ]
+  },
+  "distribution": {
+    "mode": "vendored",
+    "registryPublished": false,
+    "vendoredIife": {
+      "source": "dist/design-lens.iife.js",
+      "filename": "design-lens.iife.min.js"
+    }
+  },
+  "artifacts": {
+    "dist/computed-style-groups.json": {
+      "bytes": 4805,
+      "sha256": "bf43b279066a9ac3b4b0eaeae03820192067c9f9bd0d7606685ed186a9c7020e"
+    },
+    "dist/design-lens.css": {
+      "bytes": 7708,
+      "sha256": "41ecf7f99c91ad4d07b8b66374d530e216f8022cbb49b944be2b66992e771862"
+    },
+    "dist/design-lens.es.js": {
+      "bytes": 185315,
+      "sha256": "55f3df6336790b52ba386b758ff33fcc0666add7e0edf0fb9c251990f4471cfd"
+    },
+    "dist/design-lens.iife.js": {
+      "bytes": 136824,
+      "sha256": "199ca91c0bb10439d9c2838bb77b0647332cd46728a4117a83bcac538a5e46f0"
+    }
+  }
+}

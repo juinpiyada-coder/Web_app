@@ -1,0 +1,9 @@
+// Only the Volunteer Portal on Account Login can produce this trailing delimiter.
+add_filter('do_shortcode_tag', static function ($html, $tag) {
+    if ('kc_volunteer_login' !== $tag || !is_string($html) || !is_page(184)
+        || false === strpos($html, 'class="kc-login-help"')) {
+        return $html;
+    }
+    // Keep the form, whitespace and inline menu script intact.
+    return preg_replace('~(</p>\s*</div>\s*)\?\x3E(?=\s*(?:<script\b|\z))~', '$1', $html, 1) ?? $html;
+}, 99, 2);
